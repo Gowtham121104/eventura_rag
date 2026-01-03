@@ -1,0 +1,62 @@
+{
+  "services": [
+    {
+      "id": "service_decoration",
+      "name": "Decoration",
+      "description": "Beautiful decorations to transform your venue into a magical space",
+      "category": "DECORATION",
+      "imageUrl": "service_decoration_02",
+      "basePrice": 20000.0,
+      "rating": 4.6,
+      "reviewCount": 187,
+      "duration": "Full event day",
+      "features": [
+        "Custom theme design",
+        "Floral arrangements",
+        "Lighting setup",
+        "Stage decoration",
+        "Setup & breakdown included"
+      ],
+      "supportedEventIds": [
+        "event_wedding",
+        "event_birthday",
+        "event_party",
+        "event_engagement",
+        "event_anniversary",
+        "event_baby_shower"
+      ],
+      "vendorIds": [
+        "vendor_decor_1",
+        "vendor_decor_2"
+      ]
+    },
+    {
+      "id": "service_dj",
+      "name": "DJ / Music",
+      "description": "Professional music entertainment to keep your guests dancing",
+      "category": "DJ",
+      "imageUrl": "service_dj_02",
+      "basePrice": 12000.0,
+      "rating": 4.4,
+      "reviewCount": 142,
+      "duration": "4–6 hours",
+      "features": [
+        "Professional sound system",
+        "LED lighting effects",
+        "Wide music library",
+        "Custom playlist creation",
+        "MC services available"
+      ],
+      "supportedEventIds": [
+        "event_wedding",
+        "event_birthday",
+        "event_party",
+        "event_graduation"
+      ],
+      "vendorIds": [
+        "vendor_dj_1",
+        "vendor_dj_2"
+      ]
+    }
+  ]
+}

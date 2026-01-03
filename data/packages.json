@@ -1,0 +1,358 @@
+{
+  "packages": [
+
+ 
+    {
+      "id": "package_wedding_gold",
+      "name": "Classic Gold Wedding Package",
+      "eventId": "event_wedding",
+      "description": "Complete wedding solution with premium services",
+      "price": 250000.0,
+      "rating": 4.8,
+      "reviewCount": 45,
+      "imageUrl": "package_wedding_gold",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Venue Decoration", "description": "Full venue decoration with flowers and drapes", "mandatory": true },
+        { "title": "Photography", "description": "8 hours professional photography", "mandatory": false },
+        { "title": "Catering", "description": "300 guests multi-cuisine buffet", "mandatory": true },
+        { "title": "DJ & Music", "description": "5 hours entertainment", "mandatory": false }
+      ]
+    },
+    {
+      "id": "package_wedding_platinum",
+      "name": "Royal Platinum Wedding",
+      "eventId": "event_wedding",
+      "description": "Luxury wedding with all premium amenities",
+      "price": 500000.0,
+      "rating": 4.9,
+      "reviewCount": 28,
+      "imageUrl": "package_wedding_platinum",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Premium Venue", "description": "5-star hotel venue booking", "mandatory": false },
+        { "title": "Decoration", "description": "Designer theme decoration", "mandatory": true },
+        { "title": "Photography & Video", "description": "Complete coverage with drone", "mandatory": false },
+        { "title": "Catering", "description": "500 guests premium buffet", "mandatory": true },
+        { "title": "Entertainment", "description": "Live band & DJ", "mandatory": false }
+      ]
+    },
+    {
+      "id": "package_wedding_silver",
+      "name": "Silver Elegance Wedding",
+      "eventId": "event_wedding",
+      "description": "Elegant wedding package with essential services",
+      "price": 180000.0,
+      "rating": 4.6,
+      "reviewCount": 37,
+      "imageUrl": "package_wedding_silver",
+      "recommended": true,
+      "inclusions": [
+        { "title": "Venue Setup", "description": "Beautiful ceremony setup", "mandatory": true },
+        { "title": "Photography", "description": "6 hours coverage", "mandatory": false },
+        { "title": "Catering", "description": "200 guests buffet", "mandatory": true },
+        { "title": "Basic Music", "description": "Sound system and playlist", "mandatory": false }
+      ]
+    },
+    {
+      "id": "package_wedding_diamond",
+      "name": "Diamond Dream Wedding",
+      "eventId": "event_wedding",
+      "description": "Ultimate luxury wedding experience",
+      "price": 750000.0,
+      "rating": 4.9,
+      "reviewCount": 19,
+      "imageUrl": "package_wedding_deluxe",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Luxury Venue", "description": "Premium resort booking", "mandatory": false },
+        { "title": "Designer Decor", "description": "International designer decoration", "mandatory": true },
+        { "title": "Premium Photography", "description": "2 photographers + videographer", "mandatory": false },
+        { "title": "Gourmet Catering", "description": "5-star dining experience", "mandatory": true },
+        { "title": "Live Orchestra", "description": "Classical music performance", "mandatory": false }
+      ]
+    },
+
+ 
+    {
+      "id": "pkg_birthday_basic",
+      "name": "Kids Birthday Celebration",
+      "eventId": "event_birthday",
+      "description": "Fun-filled birthday party for children",
+      "price": 25000.0,
+      "rating": 4.5,
+      "reviewCount": 67,
+      "imageUrl": "package_birthday_basic",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Decoration", "description": "Cartoon theme decoration", "mandatory": true },
+        { "title": "Entertainment", "description": "Magic show or games", "mandatory": false },
+        { "title": "Food", "description": "Snacks and cake for 50 kids", "mandatory": true },
+        { "title": "Photography", "description": "2 hours coverage", "mandatory": false }
+      ]
+    },
+    {
+      "id": "pkg_birthday_premium",
+      "name": "Premium Birthday Bash",
+      "eventId": "event_birthday",
+      "description": "Grand birthday celebration with DJ and catering",
+      "price": 75000.0,
+      "rating": 4.7,
+      "reviewCount": 34,
+      "imageUrl": "package_birthday_premium",
+      "recommended": true,
+      "inclusions": [
+        { "title": "Venue", "description": "Party hall booking", "mandatory": false },
+        { "title": "Decoration", "description": "Premium balloon & theme decor", "mandatory": true },
+        { "title": "DJ & Music", "description": "4 hours entertainment", "mandatory": false },
+        { "title": "Catering", "description": "Dinner for 100 guests", "mandatory": true },
+        { "title": "Photography", "description": "4 hours professional coverage", "mandatory": false }
+      ]
+    },
+    {
+      "id": "pkg_birthday_family",
+      "name": "Family Birthday Gathering",
+      "eventId": "event_birthday",
+      "description": "Intimate family birthday celebration",
+      "price": 40000.0,
+      "rating": 4.4,
+      "reviewCount": 42,
+      "imageUrl": "package_birthday_adult",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Home Decor", "description": "Beautiful home decoration", "mandatory": true },
+        { "title": "Custom Cake", "description": "Designer birthday cake", "mandatory": true },
+        { "title": "Catering", "description": "Home-style meal for 30", "mandatory": true },
+        { "title": "Photography", "description": "Family photoshoot", "mandatory": false }
+      ]
+    },
+    {
+      "id": "pkg_birthday_luxury",
+      "name": "Luxury Birthday Extravaganza",
+      "eventId": "event_birthday",
+      "description": "Exclusive VIP birthday celebration",
+      "price": 120000.0,
+      "rating": 4.8,
+      "reviewCount": 28,
+      "imageUrl": "package_birthday_kids",
+      "recommended": false,
+      "inclusions": [
+        { "title": "VIP Venue", "description": "Private club or resort", "mandatory": false },
+        { "title": "Themed Decor", "description": "Custom theme decoration", "mandatory": true },
+        { "title": "Live Band", "description": "Professional music performance", "mandatory": false },
+        { "title": "Gourmet Buffet", "description": "International cuisine", "mandatory": true },
+        { "title": "Photo Booth", "description": "Fun photo memories", "mandatory": true }
+      ]
+    },
+
+
+    {
+      "id": "pkg_corporate_conference",
+      "name": "Corporate Conference Package",
+      "eventId": "event_corporate",
+      "description": "Professional setup for business conferences",
+      "price": 150000.0,
+      "rating": 4.6,
+      "reviewCount": 52,
+      "imageUrl": "package_corporate_seminar",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Conference Hall", "description": "AC hall with seating for 200", "mandatory": false },
+        { "title": "AV Equipment", "description": "Projector, sound system, mics", "mandatory": false },
+        { "title": "Catering", "description": "Tea/coffee and lunch buffet", "mandatory": true },
+        { "title": "Registration Desk", "description": "Welcome desk setup", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_corporate_teambuilding",
+      "name": "Team Building Event",
+      "eventId": "event_corporate",
+      "description": "Engaging activities for team bonding",
+      "price": 80000.0,
+      "rating": 4.5,
+      "reviewCount": 41,
+      "imageUrl": "package_corporate_teambuilding",
+      "recommended": true,
+      "inclusions": [
+        { "title": "Outdoor Venue", "description": "Resort or outdoor space", "mandatory": false },
+        { "title": "Activities", "description": "Games and team exercises", "mandatory": false },
+        { "title": "Facilitator", "description": "Professional team building expert", "mandatory": false },
+        { "title": "Meals", "description": "Breakfast, lunch, snacks", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_corporate_seminar",
+      "name": "Professional Seminar Package",
+      "eventId": "event_corporate",
+      "description": "Complete seminar and workshop setup",
+      "price": 120000.0,
+      "rating": 4.7,
+      "reviewCount": 38,
+      "imageUrl": "package_corporate_premium",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Auditorium", "description": "Lecture hall for 150", "mandatory": false },
+        { "title": "Presentation Setup", "description": "Stage and podium", "mandatory": true },
+        { "title": "Workshop Materials", "description": "Stationery and equipment", "mandatory": true },
+        { "title": "Refreshments", "description": "Beverages throughout day", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_corporate_networking",
+      "name": "Corporate Networking Event",
+      "eventId": "event_corporate",
+      "description": "Professional networking and social gathering",
+      "price": 90000.0,
+      "rating": 4.6,
+      "reviewCount": 31,
+      "imageUrl": "package_corporate_deluxe",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Lounge Venue", "description": "Upscale networking space", "mandatory": false },
+        { "title": "Cocktail Setup", "description": "Bar and appetizers", "mandatory": true },
+        { "title": "Networking Activities", "description": "Icebreakers and games", "mandatory": false },
+        { "title": "Photography", "description": "Event coverage", "mandatory": false }
+      ]
+    },
+
+ 
+    {
+      "id": "pkg_party_premium",
+      "name": "Premium Party Package",
+      "eventId": "event_party",
+      "description": "High-energy party with DJ and unlimited food",
+      "price": 100000.0,
+      "rating": 4.6,
+      "reviewCount": 38,
+      "imageUrl": "package_party_premium",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Venue", "description": "Party space for 150", "mandatory": false },
+        { "title": "DJ & Lighting", "description": "Professional DJ with LED lights", "mandatory": false },
+        { "title": "Catering", "description": "Unlimited food and beverages", "mandatory": true },
+        { "title": "Decoration", "description": "Party theme decoration", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_party_house",
+      "name": "House Party Package",
+      "eventId": "event_party",
+      "description": "Complete setup for home parties",
+      "price": 50000.0,
+      "rating": 4.5,
+      "reviewCount": 45,
+      "imageUrl": "package_party_cocktail",
+      "recommended": true,
+      "inclusions": [
+        { "title": "Sound System", "description": "Premium audio setup", "mandatory": false },
+        { "title": "Lighting", "description": "Party lights and effects", "mandatory": true },
+        { "title": "Snacks & Drinks", "description": "Finger food and beverages", "mandatory": true },
+        { "title": "Cleanup Service", "description": "Post-party cleanup", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_party_theme",
+      "name": "Themed Party Package",
+      "eventId": "event_party",
+      "description": "Complete themed party experience",
+      "price": 85000.0,
+      "rating": 4.7,
+      "reviewCount": 29,
+      "imageUrl": "package_party_theme",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Theme Decor", "description": "Full theme decoration", "mandatory": true },
+        { "title": "Costumes", "description": "Theme costumes rental", "mandatory": false },
+        { "title": "Music", "description": "Theme-appropriate playlist", "mandatory": false },
+        { "title": "Activities", "description": "Theme games and activities", "mandatory": false }
+      ]
+    },
+    {
+      "id": "pkg_party_pool",
+      "name": "Pool Party Package",
+      "eventId": "event_party",
+      "description": "Fun-filled pool party setup",
+      "price": 120000.0,
+      "rating": 4.8,
+      "reviewCount": 34,
+      "imageUrl": "package_party_pool",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Pool Access", "description": "Private pool venue", "mandatory": false },
+        { "title": "Pool Decor", "description": "Floats and pool toys", "mandatory": true },
+        { "title": "Barbeque", "description": "Outdoor BBQ setup", "mandatory": true },
+        { "title": "Lifeguard", "description": "Safety personnel", "mandatory": true }
+      ]
+    },
+
+
+    {
+      "id": "pkg_other_anniversary",
+      "name": "Anniversary Celebration",
+      "eventId": "event_anniversary",
+      "description": "Romantic setup for anniversary celebrations",
+      "price": 15000.0,
+      "rating": 4.8,
+      "reviewCount": 56,
+      "imageUrl": "package_anniversary",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Decoration", "description": "Romantic candles and flowers", "mandatory": true },
+        { "title": "Dining", "description": "Private dinner for two", "mandatory": true },
+        { "title": "Photography", "description": "1 hour couple photoshoot", "mandatory": false },
+        { "title": "Cake", "description": "Customized anniversary cake", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_other_engagement",
+      "name": "Engagement Ceremony",
+      "eventId": "event_engagement",
+      "description": "Traditional engagement setup with catering",
+      "price": 120000.0,
+      "rating": 4.7,
+      "reviewCount": 29,
+      "imageUrl": "package_engagement",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Stage Decoration", "description": "Elegant stage setup", "mandatory": true },
+        { "title": "Catering", "description": "Dinner for 200 guests", "mandatory": true },
+        { "title": "Photography", "description": "5 hours coverage", "mandatory": false },
+        { "title": "Music", "description": "Traditional music setup", "mandatory": false }
+      ]
+    },
+    {
+      "id": "pkg_other_baby_shower",
+      "name": "Baby Shower Package",
+      "eventId": "event_baby_shower",
+      "description": "Joyful baby shower celebration",
+      "price": 45000.0,
+      "rating": 4.6,
+      "reviewCount": 41,
+      "imageUrl": "package_babyshower",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Baby Theme Decor", "description": "Cute baby decorations", "mandatory": true },
+        { "title": "Games", "description": "Baby shower games", "mandatory": false },
+        { "title": "Catering", "description": "Light snacks and drinks", "mandatory": true },
+        { "title": "Gift Registry", "description": "Gift management service", "mandatory": true }
+      ]
+    },
+    {
+      "id": "pkg_other_graduation",
+      "name": "Graduation Party Package",
+      "eventId": "event_graduation",
+      "description": "Celebrate academic achievements",
+      "price": 65000.0,
+      "rating": 4.5,
+      "reviewCount": 33,
+      "imageUrl": "package_graduation",
+      "recommended": false,
+      "inclusions": [
+        { "title": "Academic Decor", "description": "Graduation theme", "mandatory": true },
+        { "title": "Photo Backdrop", "description": "Graduation photo setup", "mandatory": true },
+        { "title": "Catering", "description": "Buffet for 100 guests", "mandatory": true },
+        { "title": "DJ", "description": "Celebration music", "mandatory": false }
+      ]
+    }
+  ]
+}

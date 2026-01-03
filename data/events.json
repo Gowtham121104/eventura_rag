@@ -1,0 +1,44 @@
+{
+  "events": [
+    {
+      "id": "event_wedding",
+      "name": "Wedding",
+      "description": "Marriage ceremonies and wedding celebrations including pre-wedding and post-wedding events."
+    },
+    {
+      "id": "event_birthday",
+      "name": "Birthday",
+      "description": "Birthday celebrations for kids, adults, and milestone birthdays."
+    },
+    {
+      "id": "event_corporate",
+      "name": "Corporate Event",
+      "description": "Professional events such as conferences, seminars, meetings, and team-building activities."
+    },
+    {
+      "id": "event_party",
+      "name": "Private Party",
+      "description": "Casual and themed parties including house parties, cocktail parties, and get-togethers."
+    },
+    {
+      "id": "event_baby_shower",
+      "name": "Baby Shower",
+      "description": "Celebrations organized to welcome a new baby, including games, decorations, and catering."
+    },
+    {
+      "id": "event_graduation",
+      "name": "Graduation",
+      "description": "Celebrations marking academic achievements such as school or college graduation."
+    },
+    {
+      "id": "event_anniversary",
+      "name": "Anniversary",
+      "description": "Romantic or family celebrations commemorating wedding anniversaries."
+    },
+    {
+      "id": "event_engagement",
+      "name": "Engagement",
+      "description": "Traditional engagement ceremonies with decoration, catering, and photography."
+    }
+  ]
+}

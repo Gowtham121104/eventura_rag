@@ -1,0 +1,195 @@
+{
+  "vendors": [
+    {
+      "id": "vendor_photo_1",
+      "category": "PHOTOGRAPHY",
+      "name": "Capture Moments Studio",
+      "description": "Award-winning photography studio specializing in weddings and events",
+      "email": "info@capturemoments.com",
+      "phone": "+91 98765 43210",
+      "rating": 4.9,
+      "reviewCount": 89,
+      "price": 25000.0,
+      "experience": "12+ years",
+      "location": "Mumbai, Maharashtra",
+      "features": [
+        "Cinematic photography",
+        "Drone shots included",
+        "Same-day highlights",
+        "Premium album design",
+        "Unlimited edited photos"
+      ],
+      "portfolioImages": [
+        "portfolio_photo_01",
+        "portfolio_photo_02",
+        "portfolio_photo_03"
+      ]
+    },
+    {
+      "id": "vendor_photo_2",
+      "category": "PHOTOGRAPHY",
+      "name": "Pixel Perfect Photography",
+      "description": "Creative photography for all types of events",
+      "email": "contact@pixelperfect.com",
+      "phone": "+91 98765 43211",
+      "rating": 4.6,
+      "reviewCount": 67,
+      "price": 18000.0,
+      "experience": "8+ years",
+      "location": "Delhi NCR",
+      "features": [
+        "Traditional & candid shots",
+        "Digital album",
+        "200+ edited photos",
+        "Pre-wedding shoot available"
+      ],
+      "portfolioImages": [
+        "portfolio_photo_04",
+        "portfolio_photo_05"
+      ]
+    },
+    {
+      "id": "vendor_catering_1",
+      "category": "CATERING",
+      "name": "Royal Feast Caterers",
+      "description": "Premium catering service with diverse cuisine options",
+      "email": "info@royalfeast.com",
+      "phone": "+91 98765 43212",
+      "rating": 4.8,
+      "reviewCount": 145,
+      "price": 750.0,
+      "experience": "15+ years",
+      "location": "Bangalore, Karnataka",
+      "features": [
+        "Multi-cuisine options",
+        "Live food counters",
+        "Dessert bar included",
+        "Premium crockery & cutlery",
+        "Complimentary tasting for 4"
+      ],
+      "portfolioImages": [
+        "portfolio_catering_01",
+        "portfolio_catering_02"
+      ]
+    },
+    {
+      "id": "vendor_catering_2",
+      "category": "CATERING",
+      "name": "Spice & Delight Catering",
+      "description": "Authentic Indian cuisine catering service",
+      "email": "hello@spicedelight.com",
+      "phone": "+91 98765 43213",
+      "rating": 4.4,
+      "reviewCount": 98,
+      "price": 550.0,
+      "experience": "10+ years",
+      "location": "Pune, Maharashtra",
+      "features": [
+        "North & South Indian cuisine",
+        "Buffet & plated options",
+        "Special dietary requirements",
+        "Setup & cleanup included"
+      ],
+      "portfolioImages": [
+        "portfolio_catering_03"
+      ]
+    },
+    {
+      "id": "vendor_decor_1",
+      "category": "DECORATION",
+      "name": "Elegant Events Decor",
+      "description": "Premium event decoration and styling services",
+      "email": "info@elegantevents.com",
+      "phone": "+91 98765 43214",
+      "rating": 4.8,
+      "reviewCount": 134,
+      "price": 35000.0,
+      "experience": "14+ years",
+      "location": "Chennai, Tamil Nadu",
+      "features": [
+        "3D design preview",
+        "Premium flowers & drapes",
+        "LED & fairy lights",
+        "Themed props available",
+        "Customized entrance arch",
+        "Centerpiece arrangements"
+      ],
+      "portfolioImages": [
+        "portfolio_decor_01",
+        "portfolio_decor_02",
+        "portfolio_decor_03"
+      ]
+    },
+    {
+      "id": "vendor_decor_2",
+      "category": "DECORATION",
+      "name": "Bloom & Drape Decorators",
+      "description": "Floral and fabric decoration specialists",
+      "email": "contact@bloomdrape.com",
+      "phone": "+91 98765 43215",
+      "rating": 4.5,
+      "reviewCount": 76,
+      "price": 25000.0,
+      "experience": "9+ years",
+      "location": "Hyderabad, Telangana",
+      "features": [
+        "Fresh floral arrangements",
+        "Fabric draping",
+        "Table centerpieces",
+        "Balloon decorations",
+        "Photo booth setup"
+      ],
+      "portfolioImages": [
+        "portfolio_decor_04"
+      ]
+    },
+    {
+      "id": "vendor_dj_1",
+      "category": "DJ_MUSIC",
+      "name": "Beat Masters DJ",
+      "description": "High-energy DJ services for all types of events",
+      "email": "info@beatmasters.com",
+      "phone": "+91 98765 43216",
+      "rating": 4.7,
+      "reviewCount": 89,
+      "price": 18000.0,
+      "experience": "11+ years",
+      "location": "Gurgaon, Haryana",
+      "features": [
+        "Premium sound equipment",
+        "Wireless microphones",
+        "Fog machine & lasers",
+        "Bollywood & international hits",
+        "Karaoke setup available",
+        "Backup equipment"
+      ],
+      "portfolioImages": [
+        "portfolio_dj_01",
+        "portfolio_dj_02"
+      ]
+    },
+    {
+      "id": "vendor_dj_2",
+      "category": "DJ_MUSIC",
+      "name": "Sound Wave Entertainment",
+      "description": "Professional DJ and sound services",
+      "email": "hello@soundwave.com",
+      "phone": "+91 98765 43217",
+      "rating": 4.3,
+      "reviewCount": 65,
+      "price": 15000.0,
+      "experience": "7+ years",
+      "location": "Kolkata, West Bengal",
+      "features": [
+        "Quality sound system",
+        "Party lighting",
+        "All genre music",
+        "Live mixing",
+        "Request-friendly"
+      ],
+      "portfolioImages": [
+        "portfolio_dj_03"
+      ]
+    }
+  ]
+}
